@@ -1,5 +1,11 @@
 # create-dotfiles
 
+## 3.2.4
+
+### Patch Changes
+
+- chore(deps-dev): bump tar from 7.5.24 to 8.1.2 (#67)
+
 ## 3.2.3
 
 ### Patch Changes
