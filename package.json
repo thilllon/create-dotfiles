@@ -1,6 +1,6 @@
 {
   "name": "create-dotfiles",
-  "version": "3.2.5",
+  "version": "3.2.6",
   "description": "Sync dotfiles between your home directory and a backup folder",
   "keywords": [
     "backup",
