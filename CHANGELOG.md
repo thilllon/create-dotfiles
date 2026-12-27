@@ -1,5 +1,11 @@
 # create-dotfiles
 
+## 3.2.7
+
+### Patch Changes
+
+- chore(deps-dev): bump the npm-minor-patch group with 5 updates (#70)
+
 ## 3.2.6
 
 ### Patch Changes
